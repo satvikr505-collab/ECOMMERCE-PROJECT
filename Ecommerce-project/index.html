@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">🛒 ShopEasy</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="category.html">Category</a></li><li class="nav-item">
+        
+          <a href="cart.html" class="btn btn-warning ms-3">Cart</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+   <div class="bg-dark text-white text-center p-5">
+  <h1>Welcome to ShopEasy</h1>
+  <p>Best products at best prices</p>
+  <a href="products.html" class="btn btn-warning">Shop Now</a>
+</div>
+   <div id="slider" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+    </div>
+  </div>
+</div> 
+<div class="container mt-5">
+  <h2>Latest Products</h2>
+  <div class="row" id="product-list"></div> 
+</div>
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  © 2026 E-Commerce Website
+</footer>
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Shop by Category</h2>
+
+  <div class="row text-center">
+
+    <div class="col-md-4">
+      <a href="products.html?category=electronics" class="btn btn-outline-dark w-100">Electronics</a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="products.html?category=fashion" class="btn btn-outline-dark w-100">Fashion</a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="products.html?category=accessories" class="btn btn-outline-dark w-100">Accessories</a>
+    </div>
+ 
+  </div>
+</div>
+<form id="checkoutForm">
+  <input type="text" placeholder="Name" required class="form-control mb-2">
+  <input type="text" placeholder="Address" required class="form-control mb-2">
+  <button class="btn btn-success">Place Order</button>
+</form>
+<p id="no-result" class="text-danger"></p>
+
+<!-- Your content here -->
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script src="JS/app.js"></script>
+<button id="topBtn" class="btn btn-dark" style="position:fixed; bottom:20px; right:20px;">↑</button>
+</body>
+</html>
